@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuts & Comb | Luxury Unisex Salon</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --gold: #D4AF37;
+            --dark-gold: #B8860B;
+            --black: #0A0A0A;
+            --white: #FFFFFF;
+            --light-gray: #F5F5F5;
+            --dark-gray: #333333;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--dark-gray);
+            background-color: var(--white);
+            line-height: 1.6;
+        }
+        
+        h1, h2, h3, h4, .logo-text {
+            font-family: 'Cinzel', serif;
+            font-weight: 700;
+            color: var(--black);
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header & Navigation */
+        header {
+            background-color: var(--black);
+            color: var(--white);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo-img {
+            height: 60px;
+            width: auto;
+            margin-right: 15px;
+        }
+        
+        .logo-image {
+            height: 60px;
+            width: 60px; /* Add width to match height */
+            border-radius: 50%; /* This makes it circular */
+            object-fit: cover; /* Ensures image fits properly in circle */
+            border: 2px solid var(--gold); /* Optional: Add gold border */
+        }
+        
+        .logo-text {
+            font-size: 1.8rem;
+            color: var(--gold);
+            text-align: center;
+        }
+        
+        .logo-subtitle {
+            font-size: 0.7rem;
+            color: var(--white);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-top: 2px;
+        }
+        
+        .tagline {
+            font-size: 0.9rem;
+            color: var(--white);
+            letter-spacing: 1.5px;
+            margin-top: 3px;
+        }
+        
+        .tagline span {
+            color: var(--gold);
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 25px;
+        }
+        
+        nav ul li a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav ul li a:hover {
+            color: var(--gold);
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--white);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(10, 10, 10, 0.85), rgba(10, 10, 10, 0.8)), url('https://lh3.googleusercontent.com/p/AF1QipPu2BFJDD-4DHnBuTVP7RP0Qsff01qm4xAG8rwZ=s1360-w1360-h1020-rw');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            color: var(--white);
+            text-align: center;
+            padding: 180px 20px 100px;
+            margin-top: 90px;
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            color: var(--white);
+            margin-bottom: 20px;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            color: var(--light-gray);
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: var(--gold);
+            color: var(--black);
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 30px;
+            transition: all 0.3s;
+            border: 2px solid var(--gold);
+        }
+        
+        .cta-button:hover {
+            background-color: transparent;
+            color: var(--gold);
+        }
+        
+        /* Sections */
+        section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+        
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            width: 70px;
+            height: 3px;
+            background-color: var(--gold);
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        /* About Section */
+        .about-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+        }
+        
+        .about-text {
+            flex: 1;
+        }
+        
+        .about-image {
+            flex: 1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            height: 400px;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        
+        /* Services Section */
+        .services-section {
+            background-color: var(--light-gray);
+        }
+        
+        .service-tabs {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+        
+        .tab-btn {
+            background: none;
+            border: none;
+            padding: 12px 25px;
+            margin: 0 5px 10px;
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--dark-gray);
+            cursor: pointer;
+            border-bottom: 2px solid transparent;
+            transition: all 0.3s;
+        }
+        
+        .tab-btn.active {
+            color: var(--gold);
+            border-bottom: 2px solid var(--gold);
+        }
+        
+        .tab-btn:hover {
+            color: var(--gold);
+        }
+        
+        .service-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        
+        .service-card {
+            background-color: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .service-header {
+            background-color: var(--black);
+            color: var(--white);
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .service-header h3 {
+            color: var(--white);
+        }
+        
+        .service-price {
+            color: var(--gold);
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin: 10px 0;
+        }
+        
+        .service-body {
+            padding: 20px;
+        }
+        
+        .service-body ul {
+            list-style: none;
+        }
+        
+        .service-body li {
+            padding: 8px 0;
+            border-bottom: 1px solid var(--light-gray);
+            display: flex;
+            justify-content: space-between;
+        }
+        
+        .service-body li:last-child {
+            border-bottom: none;
+        }
+        
+        /* Offers Section */
+        .offers-section {
+            background-color: var(--black);
+            color: var(--white);
+        }
+        
+        .offers-section .section-title h2 {
+            color: var(--white);
+        }
+        
+        .offer-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .offer-card {
+            background-color: var(--dark-gray);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            border-top: 4px solid var(--gold);
+        }
+        
+        .offer-card-header {
+            padding: 25px;
+            text-align: center;
+            background-color: rgba(212, 175, 55, 0.1);
+        }
+        
+        .offer-card-header h3 {
+            color: var(--gold);
+        }
+        
+        .offer-price {
+            font-size: 2.5rem;
+            color: var(--gold);
+            font-weight: 700;
+            margin: 10px 0;
+        }
+        
+        .offer-original {
+            text-decoration: line-through;
+            color: #aaa;
+            font-size: 1.2rem;
+        }
+        
+        .offer-card-body {
+            padding: 25px;
+        }
+        
+        .offer-feature {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .offer-feature:last-child {
+            border-bottom: none;
+        }
+        
+        /* Contact Section */
+        .contact-section {
+            background-color: var(--light-gray);
+        }
+        
+        .contact-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 25px;
+        }
+        
+        .contact-icon {
+            background-color: var(--gold);
+            color: var(--black);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            flex-shrink: 0;
+        }
+        
+        .contact-text h4 {
+            margin-bottom: 5px;
+        }
+        
+        .map-container {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            height: 400px;
+        }
+        
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        .map-link {
+            display: inline-block;
+            margin-top: 15px;
+            color: var(--gold);
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        .map-link:hover {
+            text-decoration: underline;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--black);
+            color: var(--white);
+            padding: 60px 0 30px;
+        }
+        
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-logo {
+            font-size: 1.8rem;
+            color: var(--gold);
+            margin-bottom: 15px;
+        }
+        
+        .social-icons {
+            display: flex;
+            margin-top: 20px;
+        }
+        
+        .social-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            color: var(--white);
+            border-radius: 50%;
+            margin-right: 10px;
+            transition: all 0.3s;
+            text-decoration: none;
+        }
+        
+        .social-icon:hover {
+            background-color: var(--gold);
+            color: var(--black);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+            
+            .about-content {
+                flex-direction: column;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-container {
+                padding: 15px;
+            }
+            
+            nav {
+                position: fixed;
+                top: 90px;
+                left: -100%;
+                width: 100%;
+                background-color: var(--black);
+                transition: left 0.3s;
+                z-index: 999;
+            }
+            
+            nav.active {
+                left: 0;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                padding: 20px;
+            }
+            
+            nav ul li {
+                margin: 0 0 15px 0;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .hero {
+                padding: 150px 20px 80px;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            .service-cards, .offer-cards {
+                grid-template-columns: 1fr;
+            }
+            
+            .logo-image {
+                height: 50px;
+                width: 50px; /* Add matching width */
+                border-radius: 50%; /* Keep circular on mobile */
+                object-fit: cover;
+                border: 2px solid var(--gold);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="header-container container">
+            <div class="logo">
+                <div class="logo-img">
+                    <!-- Base64 logo image -->
+                    <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKYAAACUCAMAAAAu5KLjAAAAsVBMVEUAAAD////8/PwVFRUbGxtISEj19fXR0dEjIyMMDAwfHx/Gxsanp6d5eXn5+fnq6upOTk7AwMCZmZnh4eHb29svLy9/f39BQUFYWFiPj49fX19paWk1NTWhoaE8PDyHh4ewsLBFQjQaFA5VRjFuXTpQRylmYEKTiFxlWUWGbkuUdkihg0e2nVtpYToMEAB0aj6gkFeKeFJJPC15Yiu2lE/GpGKrj1u2sKiCdWhCMB0eDwX3lDADAAADhElEQVR4nO2Y2ZqcNhBGVaxiEYtAgBA0xNn3OHvy/g+WEs2ME9txvnzBmbn4z0VTrZbgSAWl7hYCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwzPngqQXeyYsPP/rYHz/59MVTq7yLzz7/4suvvv7m2+9e+nfZ2zstTi33yOlBHi1qiPmQW62EGPW6rvZ2nVSzd3W65WIq+jISZbdHQnz/8ocff/qZLV1NRMH2xqCp53ZqeQoq8NEackRUsXlBlPJAbqyO6BqGxF+mHoWrKM1F6194MX759bffhTAJ1UVK+xtTSyhI27oUIq6o29jMCn8CatkvODQr6p0OKL7G0gRU2XhYczEnVByaPoMzVd6Wl8qG4TK+Poq9pihcuGdL5MRSU28Ozcr6ZWbNuaJCjETyGs2SaL5Hf9GciI5F9XnT00PnPDoDovJs6aluhGC3mDUD7k7JsZp8tqSjoLzGUqRUZ4+abPhK0/hG6++IRN17TPs6PmgO98DcNVOiRrggTTnjlh41AwrsNZoF1eEp8TZNsVi+WJ0fsev35t6XF/5xmhUvdkfJKOYgHfmD5kGzEAsPvUZzI9LeJhRRTbVk7UOANX25MUr6jNb3RdyK1N3npDnrc2PdEbXhxk4Ra/aRDRrW7A/NfuKTd9doSq44aZkWy/E07Do5rL2mr3lx0qVpdV7L9GORZmfIt0J9FKSOVSqqZv/Y9Sac/dD+eITI15D5Gk0Rp77w+RtMsBAF92zytcZDJwmCpDur9JC2rTmH6a6uu9VLr33dFb45Lkp/uLUtz/RW7lzf3UWSTDSspT6SmSmtz6fFWH2UkmhSw5no18hu48P+ZN7a4RmS/WlLzTKRnQ3h32y0/y9ybgbnBt2U0zYq45rBOje3dlDN2pTN5qwtbfPUlkJardtyZZm4iC3fMVvrdtWq9RZrvW673ey2X7Rb/hfiWZrbbTLTKKWMzRiaaAnzMBKZ4VcZyvCZ5B0AAN4/YZjxTs0lUPptTwr+oid8gxEyzLgo5jKTwkj/XubmqYqj2ZzTMle8Abo5czYundsakQ1qsnbW2q4lN61KadfqTV/0i+dfM64N73OxcmreB2m3ud1v+zJlWinFerst2VSrZVidtkNp/vmM74XIryP/dp9yFU0ud9GRX056LOIsizLOfnb804C9EAAAAAAAAAAAAAAAAAAAAAAAAAAAPDv+ALplNEtmE6/lAAAAAElFTkSuQmCC" 
+                         alt="Cuts & Comb Logo" 
+                         class="logo-image">
+                </div>
+                <div>
+                    <div class="logo-text">CUTS & COMB</div>
+                    <div class="tagline">Calm <span>•</span> Align <span>•</span> Care</div>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#offers">Offers</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Luxury Unisex Salon</h1>
+            <p>Experience premium grooming and relaxation at Cuts & Comb, where luxury meets excellence. Our expert stylists and therapists provide personalized services in a serene atmosphere.</p>
+            <a href="#contact" class="cta-button">Book Your Appointment Now</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>About Us</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Welcome to Cuts & Comb</h3>
+                    <p>Located in the heart of Madurai Bypass, Cuts & Comb is a luxury unisex salon that redefines grooming and wellness. Our philosophy is built on three pillars: Calm, Align, and Care.</p>
+                    <p>We believe in creating a tranquil environment where our clients can escape the daily hustle, align their inner and outer beauty, and receive personalized care from our expert team.</p>
+                    <p>With state-of-the-art facilities and premium products, we offer a wide range of services for both men and women, ensuring every visit is a transformative experience.</p>
+                    <div style="margin-top: 30px;">
+                        <h4>Working Hours</h4>
+                        <p><strong>Weekdays:</strong> 9:00 AM - 8:00 PM</p>
+                        <p><strong>Weekends:</strong> 9:00 AM - 9:00 PM</p>
+                    </div>
+                </div>
+                <div class="about-image" style="background-image: url('https://lh3.googleusercontent.com/p/AF1QipPycZKlAl8C2GBKLDaWnsVLe-kTnlS4FYY5UTsf=s1360-w1360-h1020-rw');">
+                    <!-- Image added via CSS background-image -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Services</h2>
+            </div>
+            
+            <div class="service-tabs">
+                <button class="tab-btn active" data-category="unisex">Unisex Services</button>
+                <button class="tab-btn" data-category="men">Men's Services</button>
+                <button class="tab-btn" data-category="women">Women's Services</button>
+            </div>
+            
+            <div class="service-cards">
+                <!-- Unisex Services -->
+                <div class="service-card" data-category="unisex">
+                    <div class="service-header">
+                        <h3>Hair Care</h3>
+                        <div class="service-price">Starting ₹199</div>
+                    </div>
+                    <div class="service-body">
+                        <ul>
+                            <li>Basic Haircut <span>₹199</span></li>
+                            <li>Advance Haircut <span>₹699</span></li>
+                            <li>Hair Spa <span>₹699</span></li>
+                            <li>Hair Colour (Global black) <span>₹599</span></li>
+                            <li>Dandruff Treatment <span>₹899</span></li>
+                            <li>Smoothening <span>₹2499</span></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="service-card" data-category="unisex">
+                    <div class="service-header">
+                        <h3>Skin Care</h3>
+                        <div class="service-price">Starting ₹199</div>
+                    </div>
+                    <div class="service-body">
+                        <ul>
+                            <li>Facial <span>₹399</span></li>
+                            <li>Detan <span>₹199</span></li>
+                            <li>Gold Facial <span>₹749</span></li>
+                            <li>Cleanup <span>₹249</span></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="service-card" data-category="unisex">
+                    <div class="service-header">
+                        <h3>Hand & Foot Care</h3>
+                        <div class="service-price">Starting ₹399</div>
+                    </div>
+                    <div class="service-body">
+                        <ul>
+                            <li>Manicure <span>₹399</span></li>
+                            <li>Pedicure <span>₹499</span></li>
+                            <li>Hand Cut/Hand Spa <span>₹599</span></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Men's Services -->
+                <div class="service-card" data-category="men">
+                    <div class="service-header">
+                        <h3>Men's Hair Services</h3>
+                        <div class="service-price">Starting ₹349</div>
+                    </div>
+                    <div class="service-body">
+                        <ul>
+                            <li>Hair Cut <span>₹349</span></li>
+                            <li>Hair Cut + Trim <span>₹599</span></li>
+                            <li>Hair Cut + Hair Wash <span>₹599</span></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="service-card" data-category="men">
+                    <div class="service-header">
+                        <h3>Men's Grooming Combo</h3>
+                        <div class="service-price">₹999</div>
+                    </div>
+                    <div class="service-body">
+                        <ul>
+                            <li>Hair Cut</li>
+                            <li>Trim</li>
+                            <li>Head Massage</li>
+                            <li>Hair Wash</li>
+                            <li>Detan</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Women's Services -->
+                <div class="service-card" data-category="women">
+                    <div class="service-header">
+                        <h3>Women's Luxury</h3>
+                        <div class="service-price">Starting ₹199</div>
+                    </div>
+                    <div class="service-body">
+                        <ul>
+                            <li>Basic Haircut <span>₹199</span></li>
+                            <li>Advance Haircut <span>₹699</span></li>
+                            <li>Oil Massage <span>₹499</span></li>
+                            <li>Hair Spa <span>₹699</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offers Section -->
+    <section class="offers-section" id="offers">
+        <div class="container">
+            <div class="section-title">
+                <h2>Special Offers</h2>
+            </div>
+            
+            <div class="offer-cards">
+                <div class="offer-card">
+                    <div class="offer-card-header">
+                        <h3>Men's Luxury Combo</h3>
+                        <div class="offer-price">₹999</div>
+                        <div class="offer-original">Value: ₹1500</div>
+                    </div>
+                    <div class="offer-card-body">
+                        <div class="offer-feature">
+                            <span>Hair Cut</span>
+                            <span>✓</span>
+                        </div>
+                        <div class="offer-feature">
+                            <span>Trim</span>
+                            <span>✓</span>
+                        </div>
+                        <div class="offer-feature">
+                            <span>Head Massage</span>
+                            <span>✓</span>
+                        </div>
+                        <div class="offer-feature">
+                            <span>Hair Wash</span>
+                            <span>✓</span>
+                        </div>
+                        <div class="offer-feature">
+                            <span>Detan</span>
+                            <span>✓</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="offer-card">
+                    <div class="offer-card-header">
+                        <h3>Women's Weekdays Special</h3>
+                        <div class="offer-price">From ₹199</div>
+                        <div class="offer-original">Weekend prices higher</div>
+                    </div>
+                    <div class="offer-card-body">
+                        <div class="offer-feature">
+                            <span>Facial</span>
+                            <span>₹399</span>
+                        </div>
+                        <div class="offer-feature">
+                            <span>Detan</span>
+                            <span>₹199</span>
+                        </div>
+                        <div class="offer-feature">
+                            <span>Manicure</span>
+                            <span>₹399</span>
+                        </div>
+                        <div class="offer-feature">
+                            <span>Pedicure</span>
+                            <span>₹499</span>
+                        </div>
+                        <div class="offer-feature">
+                            <span>Hair Spa</span>
+                            <span>₹699</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="offer-card">
+                    <div class="offer-card-header">
+                        <h3>Gold Facial Package</h3>
+                        <div class="offer-price">₹749</div>
+                        <div class="offer-original">Value: ₹1000</div>
+                    </div>
+                    <div class="offer-card-body">
+                        <div class="offer-feature">
+                            <span>Gold Facial (or) Cleanup</span>
+                            <span>✓</span>
+                        </div>
+                        <div class="offer-feature">
+                            <span>Hair Cut</span>
+                            <span>✓</span>
+                        </div>
+                        <div class="offer-feature">
+                            <span>Trim</span>
+                            <span>✓</span>
+                        </div>
+                        <div class="offer-feature">
+                            <span>Dandruff Treatment (or) Detan</span>
+                            <span>✓</span>
+                        </div>
+                        <div class="offer-feature">
+                            <span>Hair Spa (or) Hair Colour</span>
+                            <span>✓</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Visit Our Luxury Salon</h3>
+                    <p>We're located at Palamgantham Bypass, Madurai. Book your appointment today for a transformative grooming experience.</p>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Our Location</h4>
+                            <p>Palamgantham Bypass, Madurai</p>
+                            <a href="https://maps.app.goo.gl/H1Kr2RmZ35pygjJt6" class="map-link" target="_blank">
+                                Open in Google Maps →
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Contact Number</h4>
+                            <p>+91 80157 53243 (Gayathri)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Working Hours</h4>
+                            <p><strong>Weekdays:</strong> 9:00 AM - 8:00 PM</p>
+                            <p><strong>Weekends:</strong> 9:00 AM - 9:00 PM</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Follow Us</h4>
+                            <p>@cutsandcomb_bypass</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3930.3670361159665!2d78.11961447505053!3d9.925773690171345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b00c582b1189633%3A0xdc955b7264f63933!2sMadurai%20Bypass%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1691234567890!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div>
+                    <div class="footer-logo">CUTS & COMB</div>
+                    <p class="tagline">Calm • Align • Care</p>
+                    <p>Luxury Unisex Salon & Spa at Madurai Bypass, offering premium grooming and wellness services in a serene atmosphere.</p>
+                    <div class="social-icons">
+                        <a href="https://instagram.com/cutsandcomb_bypass" class="social-icon" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/918015753243" class="social-icon" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 style="color:  var(--gold);">Quick Links</h3>
+                    <ul style="list-style: none;">
+                        <li style="margin-bottom: 10px;"><a href="#home" style="color: #aaa; text-decoration: none;">Home</a></li>
+                        <li style="margin-bottom: 10px;"><a href="#services" style="color: #aaa; text-decoration: none;">Services</a></li>
+                        <li style="margin-bottom: 10px;"><a href="#offers" style="color: #aaa; text-decoration: none;">Offers</a></li>
+                        <li style="margin-bottom: 10px;"><a href="#contact" style="color: #aaa; text-decoration: none;">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 style="color:  var(--gold);">Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt" style="margin-right: 10px; color: var(--gold);"></i> Palamgantham Bypass, Madurai</p>
+                    <p><i class="fas fa-phone-alt" style="margin-right: 10px; color: var(--gold);"></i> +91 80157 53243</p>
+                    <p><i class="fab fa-instagram" style="margin-right: 10px; color: var(--gold);"></i> @cutsandcomb_bypass</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                © 2023 Cuts & Comb Luxury Unisex Salon. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mainNav = document.getElementById('mainNav');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mainNav.classList.toggle('active');
+            mobileMenuBtn.innerHTML = mainNav.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                mainNav.classList.remove('active');
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+        
+        // Service Tab Functionality
+        const tabBtns = document.querySelectorAll('.tab-btn');
+        const serviceCards = document.querySelectorAll('.service-card');
+        
+        tabBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all buttons
+                tabBtns.forEach(b => b.classList.remove('active'));
+                
+                // Add active class to clicked button
+                btn.classList.add('active');
+                
+                const category = btn.getAttribute('data-category');
+                
+                // Show/hide service cards based on category
+                serviceCards.forEach(card => {
+                    if (category === 'unisex' || card.getAttribute('data-category') === category) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 90,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
